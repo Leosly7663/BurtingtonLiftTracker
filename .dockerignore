@@ -1,0 +1,9 @@
+.git
+.env
+data
+*.exe
+coverage.out
+*.test
+web/node_modules
+web/static/dist
+web/test-results

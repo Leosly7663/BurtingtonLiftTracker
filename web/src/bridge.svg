@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#cfe9ff"/><stop offset="1" stop-color="#f6fbfe"/>
+    </linearGradient>
+    <linearGradient id="lake" x2=".1" y2="1">
+      <stop stop-color="#afdff5"/><stop offset="1" stop-color="#78bce7"/>
+    </linearGradient>
+    <pattern id="truss" width="16" height="14" patternUnits="userSpaceOnUse" y="88">
+      <path d="M0 0 16 14M0 14 16 0M0 0v14" stroke="#264d78" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="brace" width="14" height="15" y="26" patternUnits="userSpaceOnUse">
+      <path d="M0 0 14 15M0 15 14 0M0 0h14" stroke="#284e72" stroke-width="1.9"/>
+    </pattern>
+    <g id="tower">
+      <path d="M-5 110V24h24v86" fill="#74a2c3" fill-opacity=".5" stroke="#294e76" stroke-width="2"/>
+      <path fill="url(#brace)" d="M0 26h14v75H0z"/>
+      <path stroke="#193e64" stroke-width="3" d="M0 109V24m14 85V24m-18 37h24m-25 18h24M-5 43h24"/>
+      <path stroke="#42769f" stroke-width="1.4" d="M18 106V26m-22-2v82"/>
+      <path stroke="#203d61" stroke-width="1" d="M-6 20V6m0 6h4M17 20V9m0 6h4"/>
+      <path d="M-5 29h24v4H-5zM-4 17h22v8H-4z" fill="#294e73"/>
+      <path d="M-7 19h27l-3-4H-2zM-7 25h28v3H-7z" fill="#183b62"/>
+      <path d="M-2 21h4m2 0h5m2 0h5" stroke="#b5d3e6" stroke-width="2"/>
+      <path d="M3 33h8v17H3z" fill="#406d90"/>
+      <path stroke="#1d4167" d="M-9 28v77M-7 26v78m28-77v78m2-77v77"/>
+      <path d="M-10 105h35v7h-35z" fill="#356287"/>
+      <path d="M-13 112h42l2 9h-46z" fill="#265177"/>
+      <path d="M-16 119h48v4h-48z" fill="#163f65"/>
+    </g>
+    <g id="bird" stroke="#49779d" stroke-width="1.4" stroke-linecap="round">
+      <path d="M0 0q6.5 0 8 4 2-5 8-6"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v137H0z"/>
+  <circle cx="293" cy="60" r="26" fill="#fff9dc"/>
+  <path fill="white" opacity=".76" d="M0 44q15-15 32-7c12-20 37-14 43 1q14-3 19 7l27 3H0zM362 64q18-3 24-8 10-11 23-7 12-22 35-8 10 8 19 5 11 1 17 9v10zM182 55q19-1 22-6 11-7 21 1 7-2 15 4l16 2z"/>
+  <use href="#bird" x="218" y="30"/><use href="#bird" x="242" y="21"/><use href="#bird" x="261" y="37"/>
+  <path fill="#b7d6e9" d="M0 84 60 74l65 17 76-3 56 9 44-12 24 3 47-9 51 2 57-12v44H0z"/>
+  <path fill="#97bed8" d="M0 78 82 97l64 7 55-7 34 5 74-2 44-3 38-11 26 3 63-9v40H0z"/>
+  <path fill="#78a8c6" d="M22 96h30v-7h10v-4h3v11h4v-8h9v13h116v8h10v-6h5v-6h3v10h30v3h33v-7h9v-8h3v10h5v-9h8v13h60V88h16V77h3v14h11v-6h20v24h70v12H0z"/>
+  <path fill="#508da8" d="M0 84q6-2 9 6 8-11 16-1 17-12 28 5 14-7 27 6 12-8 24 3 12-4 21 3 24-4 38 7l85 4 38-3 31 1 29-9q10-9 17 0 2-12 10-8 14-13 22-2 18-12 27-4 10-13 18-6 12-14 20-5 5-7 20-2v43H0z"/>
+  <path fill="url(#lake)" d="M0 118h480v42H0z"/>
+  <path fill="#4888bb" opacity=".54" d="M51 120h110l12 4-53 3 42 6-31 3 12 10-49-4 21-4-34-6 18-4-93-2zM492 122l-165-1-24 3 33 4-38 3 57 5-22 4 23 1-38 6 62-4-12-5 35-6-40-2z"/>
+  <path stroke="#e7f7ff" stroke-width="1.7" stroke-linecap="round" opacity=".9" d="M8 129h38m7-4h20m65 2h63m-20-4h60m33 6h60m32 0h42m23 3h24M59 136h57m-85 9h48m-22 8h81m-35-6h42m10-8h43m17-9h30m-25 14h49m23 7h65m-21 4h35m-23-18h47m-2 9h109m-47 9h34M143 135h49m-42 18h47m14 1h14m-3-19h63"/>
+  <path stroke="#264c72" stroke-width="1" d="M0 94h480M0 98h480M147 30v66m186-66v66"/>
+  <path fill="url(#truss)" d="M129 88h222v14H129z"/>
+  <path stroke="#1d4269" stroke-width="3" d="M134 88h212"/>
+  <path d="M0 100h480v5H0zM29 105h9v14h-9zM85 105h8v14h-8zM391 105h8v14h-8zM444 105h8v14h-8z" fill="#1e4569"/>
+  <path fill="#345b80" d="M228 80h24v9h-24z"/><path fill="#173858" d="M226 79h28v3h-28z"/>
+  <path stroke="#c6e0ed" stroke-width="2" d="M231 84h4m2 0h5m2 0h5"/>
+  <use href="#tower" x="126"/><use href="#tower" x="340"/>
+  <path fill="#265376" d="M0 110h83l27 7H0zM480 108h-60l-39 8h99z"/>
+  <path fill="#173e62" d="M0 113h98l21 9H0zM480 114h-83l-29 7h112z"/>
+  <path fill="#356485" d="M256 115h13v-6h7v6h20v2h9l-5 5h-41z"/>
+  <path stroke="#325778" d="M272 113v-8m24 12v-9"/>
+</svg>

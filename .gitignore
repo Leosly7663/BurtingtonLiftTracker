@@ -1,0 +1,11 @@
+/tracker
+/tracker.exe
+/.env
+/data/
+/coverage.out
+*.test
+*.test.exe
+/web/node_modules/
+/web/static/dist/
+/web/.vite/
+/web/test-results/

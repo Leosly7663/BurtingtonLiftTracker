@@ -1,0 +1,123 @@
+@media (min-width: 1600px) {
+  :root { --gap: 24px; --pad: 25px }
+  .map-card:not(.detail-map) { min-height: 485px }
+  .stat { min-height: 108px }
+}
+@media (max-width: 1180px) {
+  :root { --gap: 16px; --pad: 18px }
+  .wrap { width: 94% }
+  .top-inner { gap: 35px }
+  .system { gap: 16px }
+  .run-picker span { max-width: 105px }
+  .stat { gap: 12px }
+  .stat-title { font-size: 13px }
+  .columns .vessel-table td, .columns .vessel-table th { padding-inline: 8px }
+  .columns .vessel-table td:first-child, .columns .vessel-table th:first-child { padding-left: var(--pad) }
+  .columns .vessel-table td:last-child, .columns .vessel-table th:last-child { padding-right: var(--pad) }
+}
+@media (max-width: 1060px) {
+  nav a { gap: 6px }
+  nav a svg { display: none }
+  .brand { font-size: 19px }
+  .columns { grid-template-columns: minmax(0, 1.8fr) minmax(315px, 1fr) }
+  .stat-icon { width: 41px; height: 41px; border-radius: 12px }
+  .stat-icon svg { width: 22px; height: 22px }
+  .stat { padding: 14px; min-height: 90px }
+  .stat strong { font-size: 26px }
+  .columns .vessel-table .optional { display: none }
+  .compact .row { padding-inline: 14px; gap: 9px }
+}
+@media (max-width: 920px) {
+  .top-inner { flex-wrap: wrap; row-gap: 5px; padding-top: 14px }
+  nav { order: 3; width: 100%; justify-content: space-around; height: 50px }
+  nav a svg { display: block }
+  nav a { gap: 8px }
+  .run-picker span { max-width: 180px }
+  .columns { grid-template-columns: minmax(0, 1fr) }
+  .bridge-art { height: auto }
+  .columns .vessel-table .optional { display: table-cell }
+  .stats { gap: 12px }
+  .stat { align-items: flex-start; flex-direction: column; gap: 10px; position: relative }
+  .stat-icon { width: 34px; height: 34px; border-radius: 10px }
+  .stat-icon svg { width: 20px; height: 20px }
+  .stat-title { font-size: 12px }
+  .compact .row { min-height: 62px; padding-inline: var(--pad); gap: 12px }
+  .card-title:has(.filters) { flex-wrap: wrap }
+  .filters { flex-wrap: wrap }
+  .map-card:not(.detail-map) { min-height: 460px }
+  .page-title { margin-bottom: 0 }
+  main { padding-top: 23px }
+}
+@media (max-width: 680px) {
+  :root { --pad: 16px; --gap: 14px; --radius: 13px }
+  .wrap { width: calc(100% - 30px) }
+  nav { gap: 8px; justify-content: space-between; height: 45px }
+  nav a { font-size: 12.5px; gap: 4px }
+  nav a svg { display: none }
+  .top-inner { column-gap: 9px }
+  .brand { font-size: 18px; gap: 7px }
+  .brand img { width: 32px; height: 32px }
+  .run-picker { min-height: 34px; font-size: 12px; padding-inline: 10px; gap: 6px }
+  .run-picker span { max-width: 100px }
+  .system .connect { display: none }
+  h1 { font-size: 25px }
+  h2 { font-size: 17px }
+  main { padding-top: 18px }
+  .page-title { position: relative; display: block; padding-right: 39px }
+  .location { font-size: 12px; margin-top: 4px }
+  .clock { font-size: 12px; gap: 6px; margin-top: 3px }
+  .clock > svg { width: 15px; height: 15px }
+  .clock .icon-button { position: absolute; top: 3px; right: 0 }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px }
+  .stat { flex-direction: row; padding: 12px; align-items: center; min-height: 79px; gap: 10px }
+  .stat strong { font-size: 23px }
+  .stat-title { font-size: 12px; display: block }
+  .card-title { min-height: 57px; padding-block: 11px }
+  .vessel-table .optional, .vessel-table td:nth-child(n+5), .vessel-table th:nth-child(n+5),
+  .columns .vessel-table .optional, .columns .vessel-table td:last-child, .columns .vessel-table th:last-child { display: none }
+  .columns .vessel-table td:nth-child(4), .columns .vessel-table th:nth-child(4) { padding-right: var(--pad) }
+  .columns .vessel-table td, .columns .vessel-table th { padding-inline: 4px }
+  .map-card:not(.detail-map) { min-height: 410px }
+  .map-legend { gap: 6px 15px; font-size: 11px; padding-inline: 12px; justify-content: center }
+  .map-legend span { gap: 5px }
+  .place.water { font-size: 12px }
+  .place.hwy, .place.district, .place.outer { display: none }
+  .place.city { font-size: 11px }
+  .map-ship { width: 29px; height: 29px }
+  .map-ship svg { width: 27px; height: 27px }
+  .map-ship.approaching span:not(:hover) { font-size: 10px }
+  .bridge-pin span { display: none }
+  .map-credit { font-size: 9px }
+  .bridge-art { max-height: 160px }
+  .ship-name { gap: 7px }
+  .ship-name strong, .vessel-table td { font-size: 12px }
+  .vessel-table .tile { width: 29px; height: 29px }
+  .vessel-table .badge { padding: 4px 7px; font-size: 11px }
+  .filters { flex-wrap: nowrap; gap: 6px; width: 100% }
+  .search { flex: 1; min-width: 0; padding-inline: 8px }
+  .search input { width: 100%; font-size: 12px }
+  .select select { font-size: 12px; padding-right: 27px }
+  .row { gap: 9px }
+  .row time { font-size: 11px }
+  .events:not(.compact) time { font-size: 11px; width: 76px; text-align: right }
+  .events:not(.compact) .row > svg { display: none }
+  .row small { font-size: 11px; overflow-wrap: anywhere }
+  .row strong, .compact .row strong { font-size: 12.5px }
+  .chart { gap: 3px }
+  footer { flex-direction: column; align-items: flex-start; gap: 5px; font-size: 11px; padding-block: 15px }
+}
+@media (max-width: 395px) {
+  .stat { gap: 8px; padding: 10px }
+  .stat-title { font-size: 11px }
+  .stat-icon { width: 30px; height: 30px }
+  .stat-icon svg { width: 18px; height: 18px }
+  .run-picker > svg:first-child, .columns .vessel-table .tile { display: none }
+  .run-picker span { max-width: 85px }
+  .map-legend { gap: 6px 10px; font-size: 10px }
+  nav a { font-size: 11.5px }
+  .compact .row .tile { display: none }
+  .drawer-content .row { flex-wrap: wrap }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spin { animation: none }
+}
